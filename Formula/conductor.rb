@@ -1,25 +1,25 @@
 class Conductor < Formula
   desc "Run the Conductor CLI and daemon with bundled Node.js runtime"
   homepage "https://conductor.conductor-ai.top/"
-  version "0.18.2"
+  version "0.18.3"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lovemoon-ai/conductor/releases/download/v#{version}/conductor-v#{version}-darwin-arm64.tar.gz"
-      sha256 "d408371c27af5397cde7492da61f9cf604e73a0fbe76ac6aed72068c38b5d0f3"
+      sha256 "b882f334834de784f7d40d023bee41bb067e5304bcb86f1f313b3b8a8130e6de"
     else
       url "https://github.com/lovemoon-ai/conductor/releases/download/v#{version}/conductor-v#{version}-darwin-x64.tar.gz"
-      sha256 "d51d6286d928831c1b6e6021eb6a6e242b94c98da2aaf1d1e2be439e0c3478e8"
+      sha256 "afdd70bad20fe684bfb141c0ac5defafc9d5f71b7bc3bdbd8df74388a9975dc6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lovemoon-ai/conductor/releases/download/v#{version}/conductor-v#{version}-linux-arm64.tar.gz"
-      sha256 "366055cf0150f02f404a96c1fad95cda141bc38e4040da0ce6fce8900ccdabab"
+      sha256 "2bc08622d3a02169823dee5ec70752418b34d4219dc21bd65498144747b2b202"
     else
       url "https://github.com/lovemoon-ai/conductor/releases/download/v#{version}/conductor-v#{version}-linux-x64.tar.gz"
-      sha256 "0e834345359be6fb14ac3af8c8720a54bd086d324070c912461b13079f728c0f"
+      sha256 "b2411f7fdfd9c64309793e3e6614880e8b362554f4f4f30a2905c345d590390f"
     end
   end
 
